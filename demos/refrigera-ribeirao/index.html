@@ -71,6 +71,34 @@ footer{background:var(--dark);color:#9aa3ab;font-size:13.5px;padding:26px 0 90px
 footer b{color:#fff;display:block;font-size:16px;margin-bottom:4px}
 .wa{position:fixed;right:16px;bottom:16px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .wa svg{width:32px;height:32px;fill:#fff}
+
+.about{background:var(--dark);color:#fff}
+.about .sub{color:#b8c0c7}
+.ab{display:grid;gap:22px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:rgba(255,255,255,.06);border-left:3px solid var(--a);padding:14px}
+.stat b{display:block;font-size:28px;font-weight:800;font-stretch:80%;line-height:1.1}
+.stat span{font-size:13.5px;color:#b8c0c7}
+.stat.wide{grid-column:span 2}
+.lnk{display:inline-block;margin-top:6px;font-weight:700;border-bottom:2px solid var(--a);padding-bottom:2px}
+.dnote{margin-top:18px;font-size:12.5px;color:#5c4a00;background:#fff3c4;padding:8px 10px;border-radius:4px}
+.signs{display:grid;gap:0;border-top:1px solid #dde1e4}
+.sg{padding:16px 0;border-bottom:1px solid #dde1e4;display:grid;grid-template-columns:34px 1fr;gap:6px}
+.sg i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--a);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center;margin-top:2px}
+.sg b{display:block;font-size:17px}
+.sg span{color:var(--mut);font-size:15px}
+details{border-bottom:1px solid #dde1e4;padding:16px 0}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--a);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);margin-top:8px;max-width:62ch}
+.band{background:var(--a);color:#fff;padding:40px 0}
+.band .w{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.band h2{margin:0;color:#fff}
+.band .b2{background:#fff;color:var(--dark)}
+.logoimg{height:44px;width:auto;object-fit:contain;background:none}
+@media(min-width:780px){.ab{grid-template-columns:1.1fr 1fr;align-items:center}.signs{grid-template-columns:1fr 1fr;column-gap:40px}}
 @media(min-width:780px){
  nav{display:flex}
  .hero{min-height:620px}.hero .w{padding-bottom:64px}
@@ -86,7 +114,7 @@ footer b{color:#fff;display:block;font-size:16px;margin-bottom:4px}
 <div class="demo">Proposta de demonstração · fotos ilustrativas, serão trocadas pelas fotos reais da empresa</div>
 <div class="util"><div class="w"><span>Seg a sex 8h–18h</span><span>(16) 99388-0110</span></div></div>
 <header><div class="w">
- <a class="logo" href="#"><span class="mark">RR</span><span>Refrigera Ribeirão<small>Ar-condicionado · Ribeirão Preto</small></span></a>
+ <a class="logo" href="#"><span class="logo"><span class="mark">RR</span><span>Refrigera Ribeirão<small>Ar-condicionado · Ribeirão Preto</small></span></span></a>
  <nav><a href="#servicos">Serviços</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></nav>
  <a class="hbtn" href="https://wa.me/5516993880110?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento%20de%20ar-condicionado.">Orçamento</a>
 </div></header>
@@ -132,9 +160,50 @@ footer b{color:#fff;display:block;font-size:16px;margin-bottom:4px}
  </div>
 </div></section>
 
+<section class="sec about"><div class="w ab">
+ <div>
+  <h2>Sobre a Refrigera Ribeirão</h2>
+  <p class="sub">A Refrigera Ribeirão Ar-condicionado fica no bairro Vila Seixas, Ribeirão Preto, e cuida de ar-condicionado de casa e de comércio. Atendimento de segunda a sexta, das 8h às 18h, na Vila Seixas.</p>
+  <a class="lnk" href="https://www.google.com/maps/search/?api=1&query=Refrigera%20Ribeir%C3%A3o%20Ar-condicionado%2C%20R.%20Flor%C3%AAncio%20de%20Abreu%2C%201629%20-%20Vila%20Seixas%2C%20Ribeir%C3%A3o%20Preto%20-%20SP">Ver as avaliações no Google</a>
+  <p class="dnote">Demonstração: aqui entra a história da empresa, contada pelo dono (desde quando atende, quem é a equipe).</p>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>4,8 ★</b><span>nota no Google</span></div>
+  <div class="stat"><b>124</b><span>avaliações de clientes</span></div>
+  <div class="stat wide"><b>Seg a sex 8h–18h</b><span>horário de atendimento</span></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w">
+ <h2>Sinais de que seu ar precisa de atenção</h2>
+ <p class="sub">Quanto antes olhar, mais barato costuma sair. Se aparecer algum desses, chama no WhatsApp.</p>
+ <div class="signs">
+  <div class="sg"><i>1</i><div><b>Não gela como antes</b><span>Filtro sujo, falta de gás ou problema no compressor.</span></div></div>
+  <div class="sg"><i>2</i><div><b>Pinga dentro de casa</b><span>Normalmente é o dreno entupido ou a inclinação errada.</span></div></div>
+  <div class="sg"><i>3</i><div><b>Cheiro ruim ao ligar</b><span>Sujeira e fungo acumulados na serpentina. Pede higienização.</span></div></div>
+  <div class="sg"><i>4</i><div><b>Barulho diferente</b><span>Peça solta, ventilador batendo ou condensadora desnivelada.</span></div></div>
+  <div class="sg"><i>5</i><div><b>Conta de luz subiu</b><span>Aparelho sujo trabalha mais pra gelar o mesmo tanto.</span></div></div>
+  <div class="sg"><i>6</i><div><b>Gelo na tubulação</b><span>Pode ser filtro entupido ou gás baixo. Desliga e chama.</span></div></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="w">
+ <h2>Ar com problema? Chama agora.</h2>
+ <a class="b b2" href="https://wa.me/5516993880110?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento%20de%20ar-condicionado.">Falar no WhatsApp</a>
+</div></section>
+
+<section class="sec gray"><div class="w">
+ <h2>Perguntas frequentes</h2>
+ <p class="sub">O que mais perguntam antes de pedir orçamento.</p>
+ <details><summary>De quanto em quanto tempo limpar o ar-condicionado?</summary><p>Em casa, o comum é lavar os filtros todo mês e fazer a higienização completa a cada 6 meses a 1 ano. Em comércio, ou quando o ar fica ligado o dia todo, o intervalo é menor.</p></details>
+ <details><summary>Qual BTU preciso para o meu quarto?</summary><p>Uma conta usada no mercado é 600 BTUs por metro quadrado, somando mais 600 para cada pessoa a mais e para aparelhos que esquentam. Um quarto de 12 m² costuma usar 9.000 BTUs. O ideal é confirmar olhando o local, por causa do sol e do pé-direito.</p></details>
+ <details><summary>O ar está pingando dentro de casa. É grave?</summary><p>Quase sempre é dreno entupido ou instalação sem a inclinação certa. Não é perigoso, mas vale resolver logo para não estragar a parede e os móveis.</p></details>
+ <details><summary>Como peço orçamento?</summary><p>Pelo WhatsApp (16) 99388-0110. Manda a marca e os BTUs do aparelho, uma foto do local e o bairro.</p></details>
+</div></section>
+
 <section class="sec" id="contato"><div class="w">
  <h2>Contato</h2>
- <p class="sub">Atendimento de segunda a sexta, das 8h às 18h, na Vila Seixas.</p>
+ <p class="sub">Atendimento pelo WhatsApp, telefone ou no endereço abaixo.</p>
  <div class="contact">
   <div class="box">
    <h3>Telefone e WhatsApp</h3><p><a href="tel:+5516993880110">(16) 99388-0110</a></p>

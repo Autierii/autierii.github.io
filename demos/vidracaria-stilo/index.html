@@ -60,6 +60,32 @@ footer{border-top:1px solid var(--line);padding:26px 0 96px;font-size:13.5px;col
 footer b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:20px;color:var(--ink)}
 .wa{position:fixed;right:16px;bottom:16px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .wa svg{width:32px;height:32px;fill:#fff}
+
+.ab{display:grid;gap:24px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:#fff;padding:18px}
+.stat b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:32px;line-height:1.1;color:var(--a)}
+.stat span{font-size:13.5px;color:var(--mut)}
+.stat.wide{grid-column:span 2}
+.lnk{display:inline-block;font-weight:700;color:var(--a);border-bottom:1.5px solid var(--a)}
+.dnote{margin-top:18px;font-size:12.5px;color:#5c4a00;background:#fff3c4;padding:8px 10px;border-radius:4px}
+.types{display:grid;gap:14px}
+.ty{border:1px solid var(--line);padding:20px;background:#fff}
+.ty small{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--a);font-weight:700}
+.ty h3{font-family:"DM Serif Display";font-weight:400;font-size:24px;margin:4px 0 6px}
+.ty p{color:var(--mut);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--a);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);margin-top:8px;max-width:62ch}
+.band{background:var(--a);color:#fff;padding:44px 0;text-align:center}
+.band h2{color:#fff}
+.band p{opacity:.85;margin-bottom:20px}
+.band .b{background:#fff;color:var(--ink)}
+.logoimg{height:48px;width:auto;object-fit:contain;background:none}
+@media(min-width:780px){.ab{grid-template-columns:1.1fr 1fr;align-items:center}.types{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:780px){
  .hero{grid-template-columns:1fr 1fr;min-height:600px}
  .hero .pic{height:auto;order:2}
@@ -101,7 +127,32 @@ footer b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:
  </div>
 </div></section>
 
-<section class="sec cream"><div class="w how">
+<section class="sec"><div class="w ab">
+ <div>
+  <h2>Sobre a Stilo</h2>
+  <p class="sub">A Vidraçaria Stilo fica no bairro Campos Elíseos, Ribeirão Preto, e faz vidro sob medida para casa e comércio. Atendimento de segunda a sexta, das 7h30 às 17h30.</p>
+  <a class="lnk" href="https://www.google.com/maps/search/?api=1&query=Vidra%C3%A7aria%20Stilo%2C%20R.%20Onze%20de%20Agosto%2C%201966%20-%20Campos%20El%C3%ADseos%2C%20Ribeir%C3%A3o%20Preto%20-%20SP">Ver as avaliações no Google</a>
+  <p class="dnote">Demonstração: aqui entra a história da empresa, contada pelo dono (desde quando atende, quem é a equipe).</p>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>4,7</b><span>nota no Google</span></div>
+  <div class="stat"><b>163</b><span>avaliações de clientes</span></div>
+  <div class="stat wide"><b style="font-size:22px">Seg a sex 7h30–17h30</b><span>horário de atendimento</span></div>
+ </div>
+</div></section>
+
+<section class="sec cream"><div class="w">
+ <h2>Qual vidro usar em cada lugar</h2>
+ <p class="sub">Um resumo para ajudar na escolha. No orçamento a gente indica o certo para o seu caso.</p>
+ <div class="types">
+  <div class="ty"><small>Box e portas</small><h3>Temperado</h3><p>Bem mais resistente que o comum e, se quebrar, vira pedacinhos sem ponta. Para box, a norma pede 8 mm.</p></div>
+  <div class="ty"><small>Guarda-corpo e cobertura</small><h3>Laminado</h3><p>Duas lâminas com uma película no meio. Se trincar, os cacos ficam presos e o vidro não cai.</p></div>
+  <div class="ty"><small>Banheiro, sala e academia</small><h3>Espelho</h3><p>Cortado na medida da parede, com acabamento lapidado ou bisotado na borda.</p></div>
+  <div class="ty"><small>Janelas</small><h3>Comum ou fantasia</h3><p>O liso deixa ver tudo. O canelado e o mini boreal deixam passar luz e dão privacidade.</p></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w how">
  <div>
   <h2>Como pedir orçamento</h2>
   <p class="sub">Atendimento de segunda a sexta, das 7h30 às 17h30.</p>
@@ -124,6 +175,21 @@ footer b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:
   <div><img src="https://images.unsplash.com/photo-1520362143485-8f69eee01289?w=600&q=70&auto=format&fit=crop" alt=""></div>
   <div><img src="https://images.unsplash.com/photo-1617307074423-6344f18d357f?w=600&q=70&auto=format&fit=crop" alt=""></div>
  </div>
+</div></section>
+
+<section class="band"><div class="w">
+ <h2>Tem uma medida aí?</h2>
+ <p>Manda a foto e as medidas que a gente responde com o orçamento.</p>
+ <a class="b" href="https://wa.me/5516981560904?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento.">Chamar no WhatsApp</a>
+</div></section>
+
+<section class="sec"><div class="w">
+ <h2>Perguntas frequentes</h2>
+ <p class="sub">O que mais perguntam antes de pedir orçamento.</p>
+ <details><summary>Como tiro as medidas para o orçamento?</summary><p>Mede a largura e a altura do vão em três pontos (em cima, no meio e embaixo) e manda a menor. Junto com uma foto já dá para passar um valor aproximado. A medida final a gente confere no local.</p></details>
+ <details><summary>Por que o vidro temperado tem prazo?</summary><p>Ele é cortado e furado antes da têmpera, na medida exata do seu vão. Depois de temperado não dá para cortar, por isso é feito sob encomenda.</p></details>
+ <details><summary>Box de vidro ou de acrílico?</summary><p>O de vidro temperado dura mais, não amarela e é mais fácil de limpar. O de acrílico é mais barato, mas risca e perde a transparência com o tempo.</p></details>
+ <details><summary>Como limpar o box sem riscar?</summary><p>Água com detergente neutro e pano macio. Evite palha de aço, saponáceo e produtos com amoníaco nas ferragens.</p></details>
 </div></section>
 
 <section class="sec cream"><div class="w ct">
