@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Golpe Zero: mande a mensagem ou o print suspeito e descubra em segundos se é golpe, por quê e o que fazer.">
+  <meta name="theme-color" content="#fafafa">
+  <title>Golpe Zero — É golpe? Descubra antes de agir</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="fonts/Geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-inner">
+      <a class="marca" href="#/" aria-label="Golpe Zero, página inicial">
+        <img class="marca-logo" src="img/logo.svg" alt="" width="40" height="40">
+        <span>Golpe Zero</span>
+      </a>
+      <nav class="nav" aria-label="Principal" id="nav-topo"></nav>
+      <div class="acessib" role="group" aria-label="Acessibilidade">
+        <button type="button" id="fonte-menos" aria-label="Diminuir letra">A−</button>
+        <button type="button" id="fonte-mais" aria-label="Aumentar letra">A+</button>
+        <button type="button" id="idioma" class="idioma" lang="en">EN</button>
+        <button type="button" id="contraste" aria-pressed="false" aria-label="Alto contraste"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="faixa" id="faixa" hidden></div>
+
+  <main id="conteudo" tabindex="-1">
+    <noscript>
+      <div class="cartao">Para usar o Golpe Zero, ative o JavaScript. Enquanto isso: na dúvida, <strong>não pague, não clique em links</strong> e ligue para o número do verso do seu cartão.</div>
+    </noscript>
+  </main>
+
+  <nav class="nav-baixo" aria-label="Navegação" id="nav-baixo"></nav>
+
+  <footer class="rodape">
+    <span id="rodape-privacidade">Seu print é analisado e apagado na hora. Não guardamos nome, telefone ou mensagem.</span>
+    <span id="rodape-links">FIAP · Global Solution 2026.2 · CitizenTech · <a href="/docs">API</a> · <a href="/grafana/">Monitoramento</a></span>
+  </footer>
+</body>
+</html>
