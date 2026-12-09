@@ -62,7 +62,7 @@ img, svg { max-width: 100%; }
 .topo { position: sticky; top: 0; z-index: 20; background: rgba(250,250,250,.75); backdrop-filter: blur(20px) saturate(1.6); -webkit-backdrop-filter: blur(20px) saturate(1.6); border-bottom: 1px solid transparent; transition: border-color .3s; }
 .topo.rolou { border-bottom-color: var(--linha); }
 .topo-inner { max-width: 72rem; margin: 0 auto; display: flex; align-items: center; gap: 1rem; padding: .7rem 1.5rem; }
-.marca { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: var(--texto); font-weight: 600; font-size: 1.05rem; letter-spacing: -.02em; }
+.marca { white-space: nowrap; display: flex; align-items: center; gap: .55rem; text-decoration: none; color: var(--texto); font-weight: 600; font-size: 1.05rem; letter-spacing: -.02em; }
 .marca-logo { width: 1.75rem; height: 1.75rem; flex: none; }
 .nav { position: relative; display: flex; gap: .1rem; margin: 0 auto; }
 .nav-pilula { position: absolute; top: 0; bottom: 0; left: 0; width: 0; border-radius: var(--raio-p); background: rgba(10,10,12,.06); transition: transform .45s var(--suave-ease), width .45s var(--suave-ease); pointer-events: none; }
@@ -364,4 +364,11 @@ input[type="text"] { width: 100%; min-height: 3.3rem; font: inherit; font-size: 
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .demo-veredito { opacity: 1; transform: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+}
+
+@media (max-width: 420px) {
+  .acessib { gap: .25rem; }
+  .acessib button { min-width: 2.25rem; height: 2.25rem; font-size: .8rem; }
+  .marca { font-size: .98rem; }
+  .faixa-inner { font-size: .8rem; padding: .6rem 1rem; }
 }
