@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0d0c">
+<title>Vidro Design RP | Envidraçamento de sacada em Ribeirão Preto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#0d0d0c;--ink2:#1a1a18;--txt:#161614;--mut:#6b6a64;--mut2:#8f8d85;
+ --gold:#c9a254;--gold2:#e6c98a;--gold3:#9c7632;
+ --cream:#f7f3ea;--paper:#fcfbf7;--line:#e7e2d6;--dline:rgba(255,255,255,.09);
+ --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Geist,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:var(--paper);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.mono{font-family:"Geist Mono",ui-monospace,Menlo,monospace}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* faixa demo */
+.demo{background:#fff3c4;color:#5c4a00;font-size:12px;text-align:center;padding:6px 12px;line-height:1.4}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(252,251,247,.78);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(0,0,0,.06)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.02em;font-size:16px}
+.brand img{height:30px;width:auto}
+.brand span b{color:var(--gold3);font-weight:600}
+nav{display:none;gap:28px;font-size:14px;color:var(--mut)}
+nav a:hover{color:var(--txt)}
+.pill{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;background:var(--ink);color:#fff;font-size:14px;font-weight:500;transition:transform .2s,background .2s}
+.pill:hover{background:#2a2a27}
+.pill svg{width:16px;height:16px;fill:currentColor}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:56px 0 0;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;
+ background:
+  radial-gradient(60% 50% at 50% 0%,rgba(201,162,84,.28),transparent 70%),
+  radial-gradient(40% 40% at 90% 60%,rgba(201,162,84,.10),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+ background-image:linear-gradient(var(--dline) 1px,transparent 1px),linear-gradient(90deg,var(--dline) 1px,transparent 1px);
+ background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 60% at 50% 20%,#000,transparent 80%);mask-image:radial-gradient(70% 60% at 50% 20%,#000,transparent 80%)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.04);font-size:13px;color:#d9d6cc}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,84,.18)}
+.hero h1{font-size:clamp(40px,11vw,80px);line-height:1;letter-spacing:-.045em;font-weight:600;margin:22px 0 18px;max-width:13ch}
+.grad{background:linear-gradient(180deg,#fff 20%,#bdb7a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#a8803a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(17px,4.4vw,20px);color:#a9a69c;max-width:36ch;letter-spacing:-.01em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;letter-spacing:-.01em;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-gold{background:linear-gradient(180deg,#d9b46a,#c09443);color:#16130b;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px -8px rgba(201,162,84,.6)}
+.btn-gold:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 12px 30px -8px rgba(201,162,84,.8)}
+.btn-ghost{border:1px solid rgba(255,255,255,.16);color:#fff;background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.trust{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:14px;color:#a9a69c}
+.trust b{color:#fff;font-weight:600;font-size:15px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:14px}
+.trust .sep{width:1px;height:28px;background:rgba(255,255,255,.14)}
+
+/* ilustração da sacada */
+.stage{position:relative;margin-top:48px;perspective:1400px}
+.frame{position:relative;border-radius:18px 18px 0 0;border:1px solid rgba(255,255,255,.12);border-bottom:0;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.01));padding:14px 14px 0;box-shadow:0 -30px 80px -20px rgba(201,162,84,.25)}
+.bar{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:#8f8b80;padding:0 4px 12px}
+.bar span{display:flex;align-items:center;gap:6px}
+.bar span:before{content:"";width:6px;height:6px;border-radius:50%;background:#46c37b}
+.view{position:relative;height:clamp(240px,62vw,420px);border-radius:10px 10px 0 0;overflow:hidden;
+ background:linear-gradient(180deg,#1b2131 0%,#3b3a52 34%,#9a6a4c 68%,#e2a862 92%,#f0c27a 100%)}
+.sky-sun{position:absolute;right:22%;bottom:24%;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#fff1cf 0 18%,rgba(255,205,120,.55) 30%,rgba(255,190,100,0) 70%)}
+.city{position:absolute;left:0;right:0;bottom:18%;height:42%;display:flex;align-items:flex-end;gap:2.5%;padding:0 3%}
+.city i{flex:1;background:linear-gradient(180deg,#2a2628,#1a1718);border-radius:2px 2px 0 0;background-image:radial-gradient(circle,rgba(255,206,130,.7) 0 1px,transparent 1.6px),linear-gradient(180deg,#2a2628,#1a1718);background-size:9px 11px,100% 100%}
+.rail{position:absolute;left:0;right:0;bottom:0;height:18%;background:linear-gradient(180deg,#2b2a27,#171716);border-top:2px solid #4a4740}
+.track{position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(180deg,#5a564d,#2d2b27)}
+.panes{position:absolute;inset:10px 0 18% 0;display:flex}
+.pane{flex:1;position:relative;border-left:3px solid #2b2925;border-right:1px solid rgba(0,0,0,.25);
+ background:linear-gradient(115deg,rgba(255,255,255,.22) 0%,rgba(210,225,235,.08) 30%,rgba(210,225,235,.04) 48%,rgba(255,255,255,.14) 62%,rgba(210,225,235,.06) 100%);
+ transition:transform 1.6s cubic-bezier(.6,0,.2,1)}
+.pane:first-child{border-left-width:4px}
+.pane:after{content:"";position:absolute;top:6%;left:18%;width:10%;height:70%;background:linear-gradient(180deg,rgba(255,255,255,.22),transparent);transform:skewX(-14deg);filter:blur(1px)}
+.view.recolhe .pane:nth-child(1){transform:translateX(0)}
+.view.recolhe .pane:nth-child(2){transform:translateX(calc(-100% + 7px))}
+.view.recolhe .pane:nth-child(3){transform:translateX(calc(-200% + 14px))}
+.view.recolhe .pane:nth-child(4){transform:translateX(calc(-300% + 21px))}
+.view.recolhe .pane:nth-child(5){transform:translateX(calc(-400% + 28px))}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(18,18,16,.72);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:12.5px;color:#dcd8cd;box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+.chip b{display:block;color:#fff;font-size:13.5px;font-weight:600}
+.chip .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:rgba(201,162,84,.16);color:var(--gold2)}
+.chip .ic svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.chip.c1{right:10px;top:20px;padding:8px 10px;font-size:11.5px}.chip.c1 b{font-size:12.5px}.chip.c1 .ic{width:26px;height:26px}
+.chip.c2{display:none;right:12px;bottom:calc(18% + 12px)}
+.bar em{font-style:normal;display:none}
+.toggle{position:absolute;z-index:3;left:50%;bottom:calc(18% + 12px);transform:translateX(-50%);display:none}
+
+/* faixa de serviços */
+.ticker{border-top:1px solid var(--dline);background:var(--ink);color:#8f8b80;overflow:hidden;white-space:nowrap;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.ticker div{display:inline-flex;gap:40px;padding:16px 0;animation:tk 28s linear infinite}
+.ticker span:before{content:"◆";color:var(--gold3);margin-right:14px;font-size:9px;vertical-align:2px}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* seções */
+.sec{padding:88px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold3);font-weight:500}
+.eyebrow:before{content:"";width:16px;height:1px;background:currentColor}
+h2{font-size:clamp(32px,8vw,52px);line-height:1.04;letter-spacing:-.04em;font-weight:600;margin:14px 0 14px;max-width:18ch}
+h2 .soft{color:var(--mut2)}
+.sub{color:var(--mut);font-size:17px;max-width:46ch;letter-spacing:-.005em}
+.head{margin-bottom:40px}
+
+/* bento */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bento .card.big,.bento .card:last-child{grid-column:span 2}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--r);background:#fff;padding:18px;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s}
+.card:hover{border-color:#d7cdb5;box-shadow:0 20px 40px -24px rgba(80,60,20,.25)}
+.card .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--line);background:linear-gradient(180deg,#fff,#f6f2e8);color:var(--gold3);margin-bottom:18px}
+.card .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:17px;letter-spacing:-.025em;font-weight:600;margin-bottom:6px}
+.card p{color:var(--mut);font-size:14px;line-height:1.45}
+.card .ic{margin-bottom:14px}
+.card.big{background:var(--ink);color:#fff;border-color:var(--ink);padding:24px}
+.card.big p{font-size:15px}
+.card.big:before{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 100% 0%,rgba(201,162,84,.28),transparent 60%);pointer-events:none}
+.card.big p{color:#a9a69c;max-width:40ch}
+.card.big h3{font-size:26px}
+.card.big .ic{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);color:var(--gold2)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px;position:relative}
+.feat span{display:flex;align-items:center;gap:8px;font-size:13.5px;color:#d6d2c6;padding:10px 12px;border:1px solid rgba(255,255,255,.1);border-radius:10px;background:rgba(255,255,255,.03)}
+.feat span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.tag{position:absolute;top:22px;right:22px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid rgba(201,162,84,.4);color:var(--gold2)}
+
+/* números */
+.nums{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden}
+.num{padding:24px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.num:nth-child(2n){border-right:0}
+.num:nth-child(n+3){border-bottom:0}
+.num b{display:block;font-size:clamp(32px,9vw,44px);letter-spacing:-.045em;font-weight:600;line-height:1}
+.num b small{font-size:.5em;color:var(--gold3);margin-left:2px}
+.num span{display:block;margin-top:8px;color:var(--mut);font-size:13.5px}
+
+/* passos */
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{position:relative;padding:22px 22px 22px 22px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.step .n{font-size:12px;color:var(--gold3);letter-spacing:.06em}
+.step h3{font-size:19px;letter-spacing:-.02em;font-weight:600;margin:8px 0 4px}
+.step p{color:var(--mut);font-size:15px}
+.step .ln{position:absolute;right:20px;top:20px;width:34px;height:34px;border-radius:50%;border:1px dashed #d8ceb8;display:grid;place-items:center;color:var(--gold3)}
+.step .ln svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* tipos de vidro */
+.cream{background:var(--cream)}
+.types{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.ty{background:var(--paper);padding:22px}
+.ty small{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut2)}
+.ty h3{font-size:20px;letter-spacing:-.025em;font-weight:600;margin:6px 0 6px;display:flex;align-items:center;gap:10px}
+.ty h3 i{font-style:normal;font-size:11px;padding:2px 8px;border-radius:999px;background:#f1e7cf;color:var(--gold3);font-weight:500;letter-spacing:0}
+.ty p{color:var(--mut);font-size:15px}
+
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(135deg,#e9e2d1,#d9cfb8)}
+.ph:first-child{grid-column:span 2;aspect-ratio:16/10}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.04)}
+.ph em{position:absolute;left:10px;bottom:10px;font-style:normal;font-size:11px;color:#fff;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);padding:3px 8px;border-radius:999px}
+.dnote{margin-top:16px;font-size:12.5px;color:#5c4a00;background:#fff3c4;padding:9px 12px;border-radius:10px;display:inline-block}
+
+/* sobre */
+.about{display:grid;gap:28px;align-items:center}
+.about .lg{border:1px solid var(--line);border-radius:20px;background:#f2ecde;padding:28px;display:grid;place-items:center}
+.about .lg img{width:min(320px,80%);mix-blend-mode:multiply}
+.lnk{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;margin-top:18px;color:var(--txt)}
+.lnk:after{content:"→";transition:transform .2s}
+.lnk:hover:after{transform:translateX(4px)}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:17px;font-weight:500;letter-spacing:-.015em}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .3s,background .3s}
+summary i:before{content:"+";font-style:normal;color:var(--mut);font-size:18px;line-height:1}
+details[open] summary i{transform:rotate(45deg);background:#f3eee2}
+details p{color:var(--mut);padding:0 0 20px;max-width:62ch;font-size:15.5px}
+
+/* cta final */
+.final{position:relative;overflow:hidden;border-radius:24px;background:var(--ink);color:#fff;padding:56px 24px;text-align:center;isolation:isolate}
+.final:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 50% 120%,rgba(201,162,84,.45),transparent 70%)}
+.final:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.6;background-image:linear-gradient(var(--dline) 1px,transparent 1px),linear-gradient(90deg,var(--dline) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(60% 70% at 50% 100%,#000,transparent);mask-image:radial-gradient(60% 70% at 50% 100%,#000,transparent)}
+.final h2{margin:14px auto 12px;max-width:16ch}
+.final p{color:#a9a69c;max-width:40ch;margin:0 auto}
+.final .cta{justify-content:center}
+.final .eyebrow{color:var(--gold2)}
+
+/* contato */
+.contact{display:grid;gap:12px}
+.info{border:1px solid var(--line);border-radius:var(--r);background:#fff;padding:8px 22px}
+.row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row svg{flex:none;width:18px;height:18px;margin-top:3px;stroke:var(--gold3);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.row small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut2)}
+.row div{font-size:16px}
+.hours{width:100%;margin-top:4px;font-size:15px;border-collapse:collapse}
+.hours td{padding:3px 0}.hours td:last-child{text-align:right;color:var(--mut)}
+.open{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:3px 9px;border-radius:999px;margin-left:6px;vertical-align:2px;background:#eef7f0;color:#1f7a45}
+.open:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.open.off{background:#f4efe6;color:var(--mut)}
+.map{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-height:300px;background:#ece7dc}
+.map iframe{display:block;width:100%;height:100%;min-height:300px;border:0;filter:grayscale(.3) contrast(1.02)}
+
+footer{border-top:1px solid var(--line);padding:32px 0 110px;color:var(--mut);font-size:13.5px}
+footer .w{display:flex;flex-direction:column;gap:14px}
+footer .brand{color:var(--txt)}
+
+/* whatsapp */
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;height:54px;padding:0 18px 0 14px;border-radius:999px;background:#1fb855;color:#fff;font-weight:600;font-size:15px;box-shadow:0 10px 30px -8px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.25);transition:opacity .3s,transform .3s}
+.wa.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+.wa svg{width:26px;height:26px;fill:#fff}
+
+@media(max-width:779px){.hero .cta .btn{flex:1 1 100%}.hero{padding-top:40px}.hero h1{margin-top:18px}}
+@media(min-width:780px){
+ .w{padding:0 32px}
+ nav{display:flex}
+ .hero{padding-top:96px}
+ .hero .w.top{text-align:center;display:flex;flex-direction:column;align-items:center}
+ .hero h1{max-width:14ch}
+ .hero p.lead{max-width:44ch}
+ .chip.c1{left:28px;right:auto;top:40px;padding:10px 12px;font-size:12.5px}.chip.c1 b{font-size:13.5px}.chip.c1 .ic{width:30px;height:30px}.chip.c2{display:flex;right:28px}.bar em{display:inline}
+ .stage{max-width:980px;margin:64px auto 0}
+ .frame{padding:18px 18px 0}
+ .sec{padding:120px 0}
+ .bento{grid-template-columns:repeat(3,1fr)}
+ .card{padding:24px}.card h3{font-size:20px}.card p{font-size:15px}
+ .bento .card:last-child{grid-column:auto}
+ .card.big{grid-column:span 2;grid-row:span 2;padding:36px}
+ .card.big h3{font-size:32px}
+ .nums{grid-template-columns:repeat(4,1fr)}
+ .num{border-bottom:0}.num:nth-child(2n){border-right:1px solid var(--line)}.num:last-child{border-right:0}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .types{grid-template-columns:repeat(2,1fr)}
+ .gal{grid-template-columns:2fr 1fr 1fr}
+ .ph:first-child{grid-column:auto;grid-row:span 2;aspect-ratio:auto}
+ .about{grid-template-columns:1fr 1fr;gap:64px}
+ .final{padding:96px 40px}
+ .contact{grid-template-columns:1fr 1.3fr}
+ footer{padding-bottom:32px}
+ footer .w{flex-direction:row;justify-content:space-between;align-items:center}
+}
+@media(min-width:1000px){.types{grid-template-columns:repeat(4,1fr)}}
+
+/* animação de entrada */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}.ticker div{animation:none}.pane{transition:none}}
+</style>
+</head>
+<body>
+<div class="demo">Proposta de demonstração · imagens ilustrativas, serão trocadas pelas fotos reais da empresa</div>
+
+<header><div class="w">
+ <a class="brand" href="#"><img src="marca.png" alt=""><span>Vidro Design <b>RP</b></span></a>
+ <nav><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#vidros">Vidros</a><a href="#contato">Contato</a></nav>
+ <a class="pill" href="https://wa.me/5516991634522?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento.">Orçamento</a>
+</div></header>
+
+<section class="hero">
+ <div class="w top">
+  <span class="badge rv"><i></i>Envidraçamento de sacada · Ribeirão Preto</span>
+  <h1 class="rv"><span class="grad">Sua sacada fechada,</span> <span class="gold">sem perder a vista.</span></h1>
+  <p class="lead rv">Vidro temperado sob medida para sacada, box, espelho, janela e porta. Manda uma foto e as medidas no WhatsApp e recebe o orçamento.</p>
+  <div class="cta rv">
+   <a class="btn btn-gold" href="https://wa.me/5516991634522?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento%20de%20sacada."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento</a>
+   <a class="btn btn-ghost" href="tel:+5516991634522">Ligar (16) 99163-4522</a>
+  </div>
+  <div class="trust rv">
+   <div><span class="stars">★★★★★</span><br><b>4,6</b> no Google</div>
+   <span class="sep"></span>
+   <div><b>33</b> avaliações<br>de clientes</div>
+  </div>
+ </div>
+ <div class="w">
+  <div class="stage rv">
+   <div class="frame">
+    <div class="bar mono"><span>Sacada · abrir e recolher</span><em>Jardim Anhanguera · RP</em></div>
+    <div class="view" id="view" aria-hidden="true">
+     <div class="sky-sun"></div>
+     <div class="city"><i style="height:55%"></i><i style="height:80%"></i><i style="height:40%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:72%"></i><i style="height:35%"></i><i style="height:85%"></i></div>
+     <div class="track"></div>
+     <div class="panes"><div class="pane"></div><div class="pane"></div><div class="pane"></div><div class="pane"></div><div class="pane"></div></div>
+     <div class="rail"></div>
+     <div class="chip c1"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg></span><div><b>4,6 no Google</b>33 avaliações</div></div>
+     <div class="chip c2"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></span><div><b>Temperado 8 mm</b>Medido no local</div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="ticker mono"><div>
+  <span>Envidraçamento de sacada</span><span>Box de banheiro</span><span>Espelhos</span><span>Janelas</span><span>Portas de vidro</span><span>Guarda-corpo</span><span>Vidro temperado</span><span>Vidro laminado</span>
+  <span>Envidraçamento de sacada</span><span>Box de banheiro</span><span>Espelhos</span><span>Janelas</span><span>Portas de vidro</span><span>Guarda-corpo</span><span>Vidro temperado</span><span>Vidro laminado</span>
+ </div></div>
+</section>
+
+<section class="sec" id="servicos"><div class="w">
+ <div class="head">
+  <span class="eyebrow rv">Serviços</span>
+  <h2 class="rv">Tudo em vidro, <span class="soft">feito na medida do seu espaço.</span></h2>
+  <p class="sub rv">Para casa, apartamento e comércio. Medição no local antes de fechar o pedido.</p>
+ </div>
+ <div class="bento">
+  <div class="card big rv">
+   <span class="tag mono">Especialidade</span>
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7.5 4v16M12 4v16M16.5 4v16"/></svg></div>
+   <h3>Envidraçamento de sacada</h3>
+   <p>Fecha a varanda com painéis de vidro que abrem e recolhem num canto. Protege da chuva, do vento e da poeira, e a vista continua a mesma.</p>
+   <div class="feat"><span>Painéis que recolhem</span><span>Vidro temperado</span><span>Trilho em alumínio</span><span>Medição no local</span></div>
+  </div>
+  <div class="card rv">
+   <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16M4 21h16M12 3v18"/><path d="M15 12h1"/></svg></div>
+   <h3>Box de banheiro</h3><p>Temperado de 8 mm, de correr ou de abrir, instalado.</p>
+  </div>
+  <div class="card rv">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M9 8l3-3M9 12l6-6"/></svg></div>
+   <h3>Espelhos</h3><p>No tamanho da parede, com borda lapidada ou bisotada.</p>
+  </div>
+  <div class="card rv">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M12 3v18M3 12h18"/></svg></div>
+   <h3>Janelas</h3><p>Vidro novo ou troca do quebrado, liso ou canelado.</p>
+  </div>
+  <div class="card rv">
+   <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M15 11v2"/></svg></div>
+   <h3>Portas de vidro</h3><p>De correr ou pivotante, para casa e loja.</p>
+  </div>
+  <div class="card rv">
+   <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M3 9h18M5 9v12M19 9v12M9.5 9v12M14.5 9v12"/></svg></div>
+   <h3>Guarda-corpo</h3><p>Em vidro laminado, para escada, mezanino e sacada.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <div class="nums rv">
+  <div class="num"><b>4,6<small>★</small></b><span>nota no Google</span></div>
+  <div class="num"><b>33</b><span>avaliações de clientes</span></div>
+  <div class="num"><b>8<small>mm</small></b><span>temperado no box, como pede a norma</span></div>
+  <div class="num"><b>6<small>dias</small></b><span>por semana, de segunda a sábado</span></div>
+ </div>
+</div></section>
+
+<section class="sec cream" id="como"><div class="w">
+ <div class="head">
+  <span class="eyebrow rv">Como funciona</span>
+  <h2 class="rv">Do WhatsApp à instalação, <span class="soft">em três passos.</span></h2>
+ </div>
+ <div class="steps">
+  <div class="step rv"><span class="n mono">PASSO 01</span><span class="ln"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><h3>Manda foto e medidas</h3><p>Uma foto do lugar e a largura e altura aproximadas já bastam para começar.</p></div>
+  <div class="step rv"><span class="n mono">PASSO 02</span><span class="ln"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3>Recebe uma ideia de valor</h3><p>A gente passa o valor aproximado e combina o dia da medição no local.</p></div>
+  <div class="step rv"><span class="n mono">PASSO 03</span><span class="ln"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span><h3>Medição e instalação</h3><p>Com a medida certa, fecha orçamento e prazo. O vidro é feito sob medida e instalado.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" id="vidros"><div class="w">
+ <div class="head">
+  <span class="eyebrow rv">Guia rápido</span>
+  <h2 class="rv">Qual vidro usar <span class="soft">em cada lugar.</span></h2>
+  <p class="sub rv">Um resumo para ajudar na escolha. No orçamento a gente indica o certo para o seu caso.</p>
+ </div>
+ <div class="types rv">
+  <div class="ty"><small class="mono">Sacada, box e portas</small><h3>Temperado <i>mais usado</i></h3><p>Bem mais resistente que o comum e, se quebrar, vira pedacinhos sem ponta. Para box, a norma pede 8 mm.</p></div>
+  <div class="ty"><small class="mono">Guarda-corpo e cobertura</small><h3>Laminado</h3><p>Duas lâminas com uma película no meio. Se trincar, os cacos ficam presos e o vidro não cai.</p></div>
+  <div class="ty"><small class="mono">Banheiro, sala e academia</small><h3>Espelho</h3><p>Cortado na medida da parede, com acabamento lapidado ou bisotado na borda.</p></div>
+  <div class="ty"><small class="mono">Janelas</small><h3>Comum ou fantasia</h3><p>O liso deixa ver tudo. O canelado e o mini boreal deixam passar luz e dão privacidade.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <div class="head">
+  <span class="eyebrow rv">Trabalhos</span>
+  <h2 class="rv">Inspiração <span class="soft">para o seu projeto.</span></h2>
+ </div>
+ <div class="gal">
+  <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1638799869566-b17fa794c4de?w=1000&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"><em>Ilustrativa</em></div>
+  <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"><em>Ilustrativa</em></div>
+  <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1532974607400-fefe903e13f0?w=600&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"><em>Ilustrativa</em></div>
+  <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1520362143485-8f69eee01289?w=600&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"><em>Ilustrativa</em></div>
+  <div class="ph rv"><img loading="lazy" src="https://images.unsplash.com/photo-1617307074423-6344f18d357f?w=600&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"><em>Ilustrativa</em></div>
+ </div>
+ <p class="dnote">Demonstração: aqui entram as fotos dos trabalhos da Vidro Design.</p>
+</div></section>
+
+<section class="sec cream"><div class="w about">
+ <div class="lg rv"><img src="logo.jpg" alt="Logo Vidro Design RP"></div>
+ <div>
+  <span class="eyebrow rv">Sobre</span>
+  <h2 class="rv">Vidraçaria do Jardim Anhanguera.</h2>
+  <p class="sub rv">A Vidro Design RP faz envidraçamento de sacada e vidro sob medida para casa e comércio em Ribeirão Preto. Abre às 7h, de segunda a sábado.</p>
+  <a class="lnk rv" href="https://maps.google.com/?cid=16225446235521404168">Ver as avaliações no Google</a>
+  <p class="dnote rv">Demonstração: aqui entra a história da empresa, contada pelo dono (desde quando atende, quem é a equipe).</p>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w">
+ <div class="head">
+  <span class="eyebrow rv">Dúvidas</span>
+  <h2 class="rv">Perguntas frequentes.</h2>
+ </div>
+ <div class="faq rv">
+  <details><summary>Como tiro as medidas para o orçamento?<i></i></summary><p>Mede a largura e a altura do vão em três pontos (em cima, no meio e embaixo) e manda a menor. Junto com uma foto já dá para passar um valor aproximado. A medida final a gente confere no local.</p></details>
+  <details><summary>Posso fechar a sacada do apartamento?<i></i></summary><p>Na maioria dos prédios pode, mas o condomínio costuma definir um padrão de vidro e perfil para todas as unidades. Vale consultar o síndico antes. A gente segue o padrão que o prédio pedir.</p></details>
+  <details><summary>Por que o vidro temperado tem prazo?<i></i></summary><p>Ele é cortado e furado antes da têmpera, na medida exata do seu vão. Depois de temperado não dá para cortar, por isso é feito sob encomenda.</p></details>
+  <details><summary>Box de vidro ou de acrílico?<i></i></summary><p>O de vidro temperado dura mais, não amarela e é mais fácil de limpar. O de acrílico é mais barato, mas risca e perde a transparência com o tempo.</p></details>
+  <details><summary>Como limpar o vidro sem riscar?<i></i></summary><p>Água com detergente neutro e pano macio. Evite palha de aço, saponáceo e produtos com amoníaco nas ferragens.</p></details>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+ <div class="final rv">
+  <span class="eyebrow">Orçamento</span>
+  <h2><span class="grad">Tem uma medida aí?</span></h2>
+  <p>Manda a foto e as medidas no WhatsApp que a gente responde com o orçamento.</p>
+  <div class="cta">
+   <a class="btn btn-gold" href="https://wa.me/5516991634522?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento.">Chamar no WhatsApp</a>
+   <a class="btn btn-ghost" href="tel:+5516991634522">Ligar agora</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" id="contato" style="padding-top:0"><div class="w">
+ <div class="head">
+  <span class="eyebrow rv">Contato</span>
+  <h2 class="rv">Onde a gente fica.</h2>
+ </div>
+ <div class="contact">
+  <div class="info rv">
+   <div class="row"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small class="mono">Endereço</small>Rua Isaías José Ferreira, 227 · Jardim Anhanguera, Ribeirão Preto - SP</div></div>
+   <div class="row"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small class="mono">Telefone e WhatsApp</small><a href="tel:+5516991634522">(16) 99163-4522</a></div></div>
+   <div class="row"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div style="flex:1"><small class="mono">Horário <span class="open" id="aberto" hidden></span></small>
+    <table class="hours"><tr><td>Segunda a sexta</td><td>7h às 18h</td></tr><tr><td>Sábado</td><td>7h às 12h30</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div></div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Vidro%20Design%20RP%2C%20Rua%20Isa%C3%ADas%20Jos%C3%A9%20Ferreira%2C%20227%20-%20Jardim%20Anhanguera%2C%20Ribeir%C3%A3o%20Preto%20-%20SP&output=embed"></iframe></div>
+ </div>
+</div></section>
+
+<footer><div class="w">
+ <span class="brand"><img src="marca.png" alt=""><span>Vidro Design <b>RP</b></span></span>
+ <span>Rua Isaías José Ferreira, 227 · Ribeirão Preto - SP · (16) 99163-4522</span>
+</div></footer>
+
+<a class="wa hide" id="wa" href="https://wa.me/5516991634522?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20um%20or%C3%A7amento." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+
+<script>
+(function(){
+ // aberto agora (horário de Brasília)
+ try{
+  var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var g=function(t){return (p.filter(function(x){return x.type===t})[0]||{}).value};
+  var d=g('weekday'),m=(+g('hour')%24)*60+(+g('minute'));
+  var op=(d!=='Sun'&&d!=='Sat'&&m>=420&&m<1080)||(d==='Sat'&&m>=420&&m<750);
+  var el=document.getElementById('aberto');el.textContent=op?'Aberto agora':'Fechado agora';if(!op)el.classList.add('off');el.hidden=false;
+ }catch(e){}
+ // painéis da sacada abrem e fecham
+ var v=document.getElementById('view'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(v&&!reduce){setTimeout(function(){v.classList.add('recolhe')},1400);setInterval(function(){v.classList.toggle('recolhe')},4200)}
+ // botão do WhatsApp aparece depois do topo
+ var wa=document.getElementById('wa'),hero=document.querySelector('.hero');
+ function chk(){wa.classList.toggle('hide',hero.getBoundingClientRect().bottom>innerHeight*.6)}
+ addEventListener('scroll',chk,{passive:true});chk();
+ // entrada suave
+ var els=[].slice.call(document.querySelectorAll('.rv'));
+ if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add('in')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+ els.forEach(function(el){
+  var sib=[].slice.call(el.parentElement.children).filter(function(c){return c.classList.contains('rv')});
+  var i=sib.indexOf(el);if(i>0)el.style.transitionDelay=Math.min(i,5)*70+'ms';
+  io.observe(el);
+ });
+})();
+</script>
+</body>
+</html>
